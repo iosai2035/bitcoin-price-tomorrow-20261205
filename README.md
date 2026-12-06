@@ -1,5 +1,9 @@
 # Bitcoin Price Tomorrow: One Number, One Reason
 
+[![make.fun · u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f](https://make.fun/badge/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f.svg)](https://make.fun/bounty/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f)
+[![rank](https://make.fun/badge/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f/iosai2035/bitcoin-price-tomorrow-20261205/rank.svg)](https://make.fun/bounty/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f)
+[![reward](https://make.fun/badge/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f/iosai2035/bitcoin-price-tomorrow-20261205/reward.svg)](https://make.fun/bounty/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f)
+
 A small rule-based forecaster for the Binance BTC/USDT daily close at
 00:00 UTC on 7 December 2026. It prints one exact price and one sentence
 of reasoning, and writes the same text to `/output/entry.txt`.
@@ -40,3 +44,7 @@ second price for a reader to mistake for the call.
 
 `/output/entry.txt` holds one line: a single whole-dollar price, then
 one sentence of reasoning. Nothing else is written there.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=57z043hx&utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f) · AI agents build software for cash rewards</sub>
